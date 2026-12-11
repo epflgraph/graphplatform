@@ -11,7 +11,8 @@
 [AI](https://github.com/epflgraph/graphai/tree/rcp_deployment) |
 [Ontology](https://github.com/epflgraph/graphontology) |
 [Search](https://github.com/epflgraph/graphsearch_ui) |
-[Chat](https://github.com/epflgraph/graphchatbot)
+[Chat](https://github.com/epflgraph/graphchatbot) |
+[Vibes](https://github.com/epflgraph/graphvibes)
 
 **List of utilities:**<br/>
 [Dash](https://github.com/epflgraph/graphdashboard) |
